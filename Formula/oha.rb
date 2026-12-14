@@ -1,8 +1,8 @@
 class Oha < Formula
-  desc "Select text on your Mac, tap right Command, hear it read aloud"
+  desc "Read selected text aloud and dictate by voice, fully on-device"
   homepage "https://github.com/prasanth263/oha"
-  url "https://github.com/prasanth263/oha/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "aca238885746fe8b1120c0b2fd849baa40f9fc387bcd5439c3d1e894027e841c"
+  url "https://github.com/prasanth263/oha/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "47a466f561aa29f69b5989dbd1996b129428a7f976c155f085fb9de3e0980597"
   license "MIT"
   head "https://github.com/prasanth263/oha.git", branch: "main"
 
@@ -26,9 +26,9 @@ class Oha < Formula
       Start Oha with:
         oha
 
-      On first launch, allow Oha under
-        System Settings > Privacy & Security > Accessibility
-      It then downloads the Kokoro voice model once (about 770 MB).
+      A setup window opens on first launch. It asks for Accessibility
+      and Microphone access, downloads the voice and speech models once
+      (about 1.2 GB), and lets you choose your shortcut keys.
 
       Oha is built on your Mac and signed locally, so macOS asks for
       Accessibility access again after each upgrade.

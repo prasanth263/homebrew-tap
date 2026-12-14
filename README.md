@@ -1,6 +1,6 @@
 # Homebrew tap for Oha
 
-[Oha](https://github.com/prasanth263/oha) reads selected text aloud on your Mac, fully offline.
+[Oha](https://github.com/prasanth263/oha) reads selected text aloud and types what you say, fully offline on your Mac.
 
 ```bash
 brew install prasanth263/tap/oha
