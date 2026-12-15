@@ -1,8 +1,8 @@
 class Oha < Formula
   desc "Read selected text aloud and dictate by voice, fully on-device"
   homepage "https://github.com/prasanth263/oha"
-  url "https://github.com/prasanth263/oha/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "a5401683a813520aad0e08c1e5c6e5d0ff303151262329ab7acd2305f0a6ce5b"
+  url "https://github.com/prasanth263/oha/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "e36923154581672200ba987e5b2ec0253a35ce5631fc1c3b1eb802de3658519d"
   license "MIT"
   head "https://github.com/prasanth263/oha.git", branch: "main"
 
