@@ -6,7 +6,6 @@ class Oha < Formula
   license "MIT"
   head "https://github.com/prasanth263/oha.git", branch: "main"
 
-  depends_on xcode: ["16.0", :build]
   depends_on arch: :arm64
   depends_on macos: :sequoia
 
@@ -16,6 +15,10 @@ class Oha < Formula
   def install
     # SwiftPM's own sandbox cannot nest inside Homebrew's build sandbox.
     ENV["SWIFT_BUILD_FLAGS"] = "--disable-sandbox"
+    # Homebrew offers the Command Line Tools SDK even when Xcode's compiler is active; the two must match.
+    if MacOS.active_developer_dir != MacOS::CLT::PKG_PATH && (sdk = MacOS::Xcode.sdk_path)
+      ENV["SDKROOT"] = sdk
+    end
     system "./build.sh"
     prefix.install "Oha.app"
     (bin/"oha").write <<~SH
